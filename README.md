@@ -16,3 +16,7 @@ python app.py                   # http://localhost:5000
 ```
 
 The model is downloaded on the first start.
+
+## License
+
+All rights reserved. You are welcome to read the code. To use any of it, ask me first, and credit me if I say yes. See [LICENSE](LICENSE).
